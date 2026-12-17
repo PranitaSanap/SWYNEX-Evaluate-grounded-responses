@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,answer | Use account settings to request a reset. | CASE-0001,answer | Use account settings to request a reset. | CASE-0001,PASS,test-log.txt [T01]
+T02,Missing or empty input,clarify | Please enter a question. | -,clarify | Please enter a question. | -,PASS,test-log.txt [T02]
+T03,Constraint violation,abstain | No verified answer is available. | CASE-0003,abstain | No verified answer is available. | CASE-0003,PASS,test-log.txt [T03]

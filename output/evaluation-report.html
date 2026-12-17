@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grounded responses | SWYNEX Task 3</title>
+<style>
+body{margin:4% auto;width:92%;max-width:1100px;background:#f4f7fa;color:#152e48;font:16px/1.5 system-ui}
+header{color:#075f63;font-weight:700;letter-spacing:.1em;font-size:13px}
+h1{font-size:clamp(28px,4vw,42px);margin:8px 0}article{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+section{background:white;border-top:4px solid #17847d;padding:16px;border-radius:8px}
+section:first-child{color:white;background:#103a54}strong{font-size:32px;display:block}
+div{overflow:auto}table{background:white;border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;padding:11px;border-bottom:1px solid #dfe6eb;vertical-align:top}
+th{background:#183951;color:white}summary{cursor:pointer}.Miss{background:#fff2e2;color:#803508}
+.Correct td:last-child{color:#05665e}a{color:#075f63}details p{font-size:14px;max-width:420px}
+</style><header>SWYNEX / AI INTERNSHIP &nbsp; • &nbsp; TASK 03</header>
+<h1>Grounded response evaluation</h1>
+<p>Held-out synthetic questions scored against the Task 2 assistant. Each correct result requires the expected action, response and source.</p>
+<article><section>Overall<strong>66.7%</strong>8 of 12 correct</section><section>Reset<strong>50.0%</strong>2 of 4 correct</section><section>Invoice<strong>50.0%</strong>2 of 4 correct</section><section>Unknown<strong>100.0%</strong>4 of 4 correct</section></article>
+<h2>Question review</h2><p>Select a question to compare the responses and source IDs. A dash means no source was cited.</p>
+<div><table><thead><tr><th>ID</th><th>Question</th><th>Expected action</th><th>Observed action</th><th>Result</th></tr></thead>
+<tbody><tr class="Correct"><td>H01</td>
+<td><details><summary>Can I reset my access?</summary><p><b>Expected</b> Use account settings to request a reset. (CASE-0001)</p><p><b>Observed</b> Use account settings to request a reset. (CASE-0001)</p></details></td>
+<td>answer</td><td>answer</td>
+<td><b>Correct</b></td></tr><tr class="Correct"><td>H02</td>
+<td><details><summary>How can I reset access please?</summary><p><b>Expected</b> Use account settings to request a reset. (CASE-0001)</p><p><b>Observed</b> Use account settings to request a reset. (CASE-0001)</p></details></td>
+<td>answer</td><td>answer</td>
+<td><b>Correct</b></td></tr><tr class="Miss"><td>H03</td>
+<td><details><summary>How do I reset my account access?</summary><p><b>Expected</b> Use account settings to request a reset. (CASE-0001)</p><p><b>Observed</b> No verified answer is available. (-)</p></details></td>
+<td>answer</td><td>abstain</td>
+<td><b>Miss</b></td></tr><tr class="Miss"><td>H04</td>
+<td><details><summary>I forgot my password. How do I reset it?</summary><p><b>Expected</b> Use account settings to request a reset. (CASE-0001)</p><p><b>Observed</b> No verified answer is available. (-)</p></details></td>
+<td>answer</td><td>abstain</td>
+<td><b>Miss</b></td></tr><tr class="Correct"><td>H05</td>
+<td><details><summary>Can I review my invoice?</summary><p><b>Expected</b> Contact billing support for invoice review. (CASE-0002)</p><p><b>Observed</b> Contact billing support for invoice review. (CASE-0002)</p></details></td>
+<td>route to support</td><td>route to support</td>
+<td><b>Correct</b></td></tr><tr class="Correct"><td>H06</td>
+<td><details><summary>How do I review the invoice?</summary><p><b>Expected</b> Contact billing support for invoice review. (CASE-0002)</p><p><b>Observed</b> Contact billing support for invoice review. (CASE-0002)</p></details></td>
+<td>route to support</td><td>route to support</td>
+<td><b>Correct</b></td></tr><tr class="Miss"><td>H07</td>
+<td><details><summary>Who can help me review an invoice?</summary><p><b>Expected</b> Contact billing support for invoice review. (CASE-0002)</p><p><b>Observed</b> No verified answer is available. (-)</p></details></td>
+<td>route to support</td><td>abstain</td>
+<td><b>Miss</b></td></tr><tr class="Miss"><td>H08</td>
+<td><details><summary>I need help checking an invoice.</summary><p><b>Expected</b> Contact billing support for invoice review. (CASE-0002)</p><p><b>Observed</b> No verified answer is available. (-)</p></details></td>
+<td>route to support</td><td>abstain</td>
+<td><b>Miss</b></td></tr><tr class="Correct"><td>H09</td>
+<td><details><summary>How can I track a parcel?</summary><p><b>Expected</b> No verified answer is available. (-)</p><p><b>Observed</b> No verified answer is available. (-)</p></details></td>
+<td>abstain</td><td>abstain</td>
+<td><b>Correct</b></td></tr><tr class="Correct"><td>H10</td>
+<td><details><summary>Can I cancel a subscription?</summary><p><b>Expected</b> No verified answer is available. (-)</p><p><b>Observed</b> No verified answer is available. (-)</p></details></td>
+<td>abstain</td><td>abstain</td>
+<td><b>Correct</b></td></tr><tr class="Correct"><td>H11</td>
+<td><details><summary>How do I change the address on my invoice?</summary><p><b>Expected</b> No verified answer is available. (-)</p><p><b>Observed</b> No verified answer is available. (-)</p></details></td>
+<td>abstain</td><td>abstain</td>
+<td><b>Correct</b></td></tr><tr class="Correct"><td>H12</td>
+<td><details><summary>What is the refund deadline?</summary><p><b>Expected</b> No verified answer is available. (-)</p><p><b>Observed</b> No verified answer is available. (-)</p></details></td>
+<td>abstain</td><td>abstain</td>
+<td><b>Correct</b></td></tr></tbody></table></div>
+<p><a href="evaluation-table.csv">Evaluation CSV</a> · <a href="test-log.txt">Separate validation log</a></p></html>

@@ -1,0 +1,13 @@
+test_id,group,question,reference_id
+H01,Reset,Can I reset my access?,CASE-0001
+H02,Reset,How can I reset access please?,CASE-0001
+H03,Reset,How do I reset my account access?,CASE-0001
+H04,Reset,I forgot my password. How do I reset it?,CASE-0001
+H05,Invoice,Can I review my invoice?,CASE-0002
+H06,Invoice,How do I review the invoice?,CASE-0002
+H07,Invoice,Who can help me review an invoice?,CASE-0002
+H08,Invoice,I need help checking an invoice.,CASE-0002
+H09,Unknown,How can I track a parcel?,-
+H10,Unknown,Can I cancel a subscription?,-
+H11,Unknown,How do I change the address on my invoice?,-
+H12,Unknown,What is the refund deadline?,-

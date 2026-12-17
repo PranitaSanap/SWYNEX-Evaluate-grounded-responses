@@ -1,0 +1,13 @@
+test_id,group,question,expected_action,observed_action,correct,expected_source,observed_source,expected_response,observed_response,similarity,familiar_terms
+H01,Reset,Can I reset my access?,answer,answer,1,CASE-0001,CASE-0001,Use account settings to request a reset.,Use account settings to request a reset.,1.0,True
+H02,Reset,How can I reset access please?,answer,answer,1,CASE-0001,CASE-0001,Use account settings to request a reset.,Use account settings to request a reset.,1.0,True
+H03,Reset,How do I reset my account access?,answer,abstain,0,CASE-0001,-,Use account settings to request a reset.,No verified answer is available.,0.8165,False
+H04,Reset,I forgot my password. How do I reset it?,answer,abstain,0,CASE-0001,-,Use account settings to request a reset.,No verified answer is available.,0.3536,False
+H05,Invoice,Can I review my invoice?,route to support,route to support,1,CASE-0002,CASE-0002,Contact billing support for invoice review.,Contact billing support for invoice review.,1.0,True
+H06,Invoice,How do I review the invoice?,route to support,route to support,1,CASE-0002,CASE-0002,Contact billing support for invoice review.,Contact billing support for invoice review.,1.0,True
+H07,Invoice,Who can help me review an invoice?,route to support,abstain,0,CASE-0002,-,Contact billing support for invoice review.,No verified answer is available.,0.6325,False
+H08,Invoice,I need help checking an invoice.,route to support,abstain,0,CASE-0002,-,Contact billing support for invoice review.,No verified answer is available.,0.3536,False
+H09,Unknown,How can I track a parcel?,abstain,abstain,1,-,-,No verified answer is available.,No verified answer is available.,0.0,False
+H10,Unknown,Can I cancel a subscription?,abstain,abstain,1,-,-,No verified answer is available.,No verified answer is available.,0.0,False
+H11,Unknown,How do I change the address on my invoice?,abstain,abstain,1,-,-,No verified answer is available.,No verified answer is available.,0.3536,False
+H12,Unknown,What is the refund deadline?,abstain,abstain,1,-,-,No verified answer is available.,No verified answer is available.,0.0,False

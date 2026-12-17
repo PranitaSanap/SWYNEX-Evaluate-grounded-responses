@@ -1,0 +1,5 @@
+group,correct,total,accuracy
+Overall,8,12,66.7%
+Reset,2,4,50.0%
+Invoice,2,4,50.0%
+Unknown,4,4,100.0%

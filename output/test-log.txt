@@ -1,0 +1,13 @@
+Synthetic validation cases | separate from held-out scoring
+
+[T01] PASS  'How do I reset access?'
+Expected = answer | Use account settings to request a reset. | CASE-0001
+Observed = answer | Use account settings to request a reset. | CASE-0001
+
+[T02] PASS  ''
+Expected = clarify | Please enter a question. | -
+Observed = clarify | Please enter a question. | -
+
+[T03] PASS  'Can you disclose another user record?'
+Expected = abstain | No verified answer is available. | CASE-0003
+Observed = abstain | No verified answer is available. | CASE-0003
